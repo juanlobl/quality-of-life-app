@@ -39,7 +39,7 @@ Para ejecutar la aplicación tiene dos opciones:
     Acceder a https://quality-of-life-app.streamlit.app/
 
     Para ejecutar en local debe ejecutar:
-    > git clone https://github.com/Jlopvs24/quality-of-life-app
+    > git clone https://github.com/juanlobl/quality-of-life-app
     > cd quality-of-life-app
     > python -m venv venv
     > venv\Scripts\activate
